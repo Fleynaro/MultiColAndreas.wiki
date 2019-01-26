@@ -15,7 +15,7 @@ Vehicle & Player collision detection
 > **CA_AddPlayer**(playerid); _//make collision detection for a player_                                          
 > **CA_RemoveVehicle**(vehicleid);                                           
 > **CA_RemovePlayer**(playerid);                                           
-> **CA_StartUpdate**(delay); _//start updating collision model positions. This should be added in begining of your gamemode. Delay should be set to 50-200ms._
+> **CA_StartUpdate**(delay); _//start updating collision model positions. This should be added in the begining of your gamemode. The parameter delay should be set to 50-200ms._
 
 The new parameter **world** in existing functions:
 > **CA_CreateObject**(modelid, Float:x, Float:y, Float:z, Float:rx, Float:ry, Float:rz, bool:add = false, **world = 0**);     
